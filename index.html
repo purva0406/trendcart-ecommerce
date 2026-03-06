@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TrendCart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>TrendCart</h1>
+<div class="cart">Cart: <span id="cart-count">0</span></div>
+</header>
+
+<div class="products">
+
+<div class="product">
+<h3>T-Shirt</h3>
+<p>₹500</p>
+<button onclick="addToCart(500)">Add to Cart</button>
+</div>
+
+<div class="product">
+<h3>Shoes</h3>
+<p>₹1500</p>
+<button onclick="addToCart(1500)">Add to Cart</button>
+</div>
+
+<div class="product">
+<h3>Watch</h3>
+<p>₹2000</p>
+<button onclick="addToCart(2000)">Add to Cart</button>
+</div>
+
+</div>
+
+<div class="cart-section">
+<h2>Your Cart</h2>
+<ul id="cart-items"></ul>
+<h3>Total: ₹<span id="total">0</span></h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
